@@ -4,12 +4,15 @@ Lectura de todo el manuscrito de Princeton (Garrett C0940 no. 4, imágenes 2 a 1
 
 Los versos y su orden son los del libro [El libro de Chilam Balam de Chumayel, en maya y en español, verso por verso](https://github.com/ElLibrero/Chumayel-en-verso) (numeración de Munro S. Edmonson). Este repositorio no cambia el libro: lo acompaña.
 
+Página web (para leer y buscar verso por verso): https://ellibrero.github.io/Chumayel-signos-del-escriba/
+
 Autoría: Ixkik' Kuchuma. Licencia: CC0 1.0 (dominio público), libre para copiar, citar y editar.
 
 ## Archivos
 
 | Archivo | Qué es |
 |---|---|
+| `index.html` | La página web: los 6.539 versos con sus signos, buscador por número de verso o palabra, filtros y salto a cada imagen del facsímil |
 | `Columna_maya_con_signos_del_escriba_borrador_v4.pdf` | La columna completa (163 páginas): número de verso, maya colonial con los signos del escribano y traducción al español. Los 6.539 versos, hasta el *Finis*. La clave de signos está en la primera página |
 | `La_rueda_de_los_katunes_como_se_lee_en_el_manuscrito.pdf` | La página 76 del manuscrito (la rueda de los katunes), leída rótulo por rótulo, con la traducción de cada verso |
 | `rows_final_lect4.json` | Los datos: un registro por verso (página, número, texto, signos al final, signos dentro, mayúsculas, notas al margen, daños, y la lectura anterior de cada verso retocado) |
