@@ -8,6 +8,8 @@ Los versos y su orden son los del libro [El libro de Chilam Balam de Chumayel, e
 
 Página web (para leer y buscar verso por verso): https://ellibrero.github.io/Chumayel-signos-del-escriba/
 
+Facsímil del manuscrito (Biblioteca de la Universidad de Princeton): https://dpul.princeton.edu/mesoamerican/catalog/0z708w51x . Aquí «imagen 11» quiere decir la imagen número 11 de ese facsímil; este repositorio no incluye las fotos.
+
 Autoría: Ixkik' Kuchuma. Licencia: CC0 1.0 (dominio público), libre para copiar, citar y editar.
 
 ## Archivos
