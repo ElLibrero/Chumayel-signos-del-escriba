@@ -4,6 +4,8 @@ Lectura de todo el manuscrito de Princeton (Garrett C0940 no. 4, imágenes 2 a 1
 
 Los versos y su orden son los del libro [El libro de Chilam Balam de Chumayel, en maya y en español, verso por verso](https://github.com/ElLibrero/Chumayel-en-verso) (numeración de Munro S. Edmonson). Este repositorio no cambia el libro: lo acompaña.
 
+**Numeración canónica.** Los números de verso son los de Munro S. Edmonson (*Heaven Born Mérida and Its Destiny*, 1986), que aquí se toman como la numeración canónica del Chumayel: una lista de versos fija y numerada para que cualquiera pueda citar y discutir un pasaje con referencia a un verso concreto. En la página web cada verso tiene su enlace (por ejemplo, `#v4372`).
+
 Página web (para leer y buscar verso por verso): https://ellibrero.github.io/Chumayel-signos-del-escriba/
 
 Autoría: Ixkik' Kuchuma. Licencia: CC0 1.0 (dominio público), libre para copiar, citar y editar.
@@ -38,3 +40,7 @@ Es un borrador de trabajo: lectura a ojo sobre imágenes de 150 puntos por pulga
 ## Cómo citar
 
 Kuchuma, I. (2026). *Los signos del escribano del Chilam Balam de Chumayel: columna con lectura completa del manuscrito* (borrador v4). https://github.com/ElLibrero/Chumayel-signos-del-escriba
+
+## Palabras clave
+
+Chilam Balam de Chumayel, manuscrito de Princeton, signos del escribano, puntuación del escribano, maya yucateco colonial, libro maya en verso, Edmonson, katunes, profecías mayas, Zuyúa, facsímil, transcripción, traducción al español, literatura maya, Yucatán, dominio público, CC0.
